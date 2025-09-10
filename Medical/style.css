@@ -1,0 +1,55 @@
+:root {
+  --mavi: #6bc2f1;
+}
+header {
+  background: url("img/headerbg.jpg") 60% 50% / cover;
+}
+.bg-mavi {
+  background-color: var(--mavi);
+}
+.text-mavi {
+  color: var(--mavi);
+}
+.vh-50 {
+  height: 50vh;
+}
+#hekimbaba {
+  max-width: 440px;
+}
+#surgeons {
+  background: url("img/surgeons.jpg") center/cover;
+}
+#children {
+  background: url("img/children.jpg") center/cover;
+}
+#surgeons:hover,
+#children:hover {
+  opacity: 0.5;
+}
+#surgeons:hover a,
+#children:hover a {
+  display: initial !important;
+}
+.carousel-item {
+  height: 50vh;
+}
+.carousel-indicators button {
+  border-radius: 50%;
+  width: 45px !important;
+  height: 45px !important;
+}
+.carousel-caption {
+  bottom: 5rem !important;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: 75% !important;
+}
+@media only screen and(min-width:768px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 40%;
+  }
+  .carousel-control-prev  span{ left: 50%;}
+  .carousel-control-next  span{ right: 50%;}
+}
